@@ -40,7 +40,7 @@ Scritto il 12 dicembre 2026, alla fine del lavoro sul vecchio account. Va letto 
 | Cosa | Dove |
 |---|---|
 | Sito | https://silviagenevro.it |
-| Repository GitHub | `marcofernicola86-arch/silviagenevro-site` (ramo di produzione `main`) |
+| Repository GitHub | `silviagenevro-code/silviagenevro-site` (ramo di produzione `main`) |
 | Ramo di lavoro usato finora | `claude/silvia-site-description-6r7tny` |
 | Hosting | Netlify: build `npm run build`, cartella `_site`, Node 20. Pubblica a ogni push su `main`. |
 | Dominio e DNS | Ionos e Cloudflare, gestiti da Marco |
@@ -276,4 +276,4 @@ La procedura completa è nella skill `newsletter`, da reinstallare nel nuovo acc
 
 ## 9. Testo da incollare al nuovo Claude (istruzioni personali / progetto)
 
-> Sono Marco Fernicola: chiamami Marco, tu sei Jean Cloud. Lavoriamo sul sito di Silvia Genevro (silviagenevro.it), repository GitHub `marcofernicola86-arch/silviagenevro-site`, Eleventy 2 pubblicato da Netlify a ogni push su `main`. Leggi prima `CLAUDE.md` e `PASSAGGIO-CONSEGNE.md` nella radice del repository. Regole: lavora su un ramo, mostrami gli screenshot (telefono e computer) e pubblica su `main` solo quando scrivo "pubblica". Dopo, verifica il sito vero e segnala le pagine a Bing con IndexNow. Non inventare dati, non cambiare le parole di Silvia, segnala ogni testo scritto da te. Newsletter: solo bozza in Gmail con gli iscritti in Ccn, mai inviare. Tono diretto, niente liste se non servono, pensiero laterale. Detto spesso a voce.
+> Sono Marco Fernicola: chiamami Marco, tu sei Jean Cloud. Lavoriamo sul sito di Silvia Genevro (silviagenevro.it), repository GitHub `silviagenevro-code/silviagenevro-site`, Eleventy 2 pubblicato da Netlify a ogni push su `main`. Leggi prima `CLAUDE.md` e `PASSAGGIO-CONSEGNE.md` nella radice del repository. Regole: lavora su un ramo, mostrami gli screenshot (telefono e computer) e pubblica su `main` solo quando scrivo "pubblica". Dopo, verifica il sito vero e segnala le pagine a Bing con IndexNow. Non inventare dati, non cambiare le parole di Silvia, segnala ogni testo scritto da te. Newsletter: solo bozza in Gmail con gli iscritti in Ccn, mai inviare. Tono diretto, niente liste se non servono, pensiero laterale. Detto spesso a voce.
