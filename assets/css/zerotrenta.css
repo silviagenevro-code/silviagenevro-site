@@ -1,0 +1,109 @@
+/* =====================================================================
+   ZEROTRENTA – stile usato SOLO dalla pagina /zerotrenta/
+   È caricato solo lì e ogni regola parte da .pagina-zerotrenta,
+   così il resto del sito non cambia colori.
+   ===================================================================== */
+.pagina-zerotrenta {
+  --zt-blu: #013260;
+  --zt-ambra: #f5ad33;
+  --zt-ambra-chiaro: #fff5e0;
+  --zt-testo: #2a3f55;
+  --zt-chiaro-su-blu: #dbe6f0;
+  color: var(--zt-testo);
+}
+
+/* sezioni: più larghe di quelle del sito (1120 px), fasce colorate a tutta larghezza */
+.pagina-zerotrenta main, .pagina-zerotrenta .section { max-width: 1120px; padding: 72px 24px; box-sizing: border-box; }
+.pagina-zerotrenta .zt-scuro,
+.pagina-zerotrenta .zt-chiaro,
+.pagina-zerotrenta .zt-ambra { clip-path: inset(0 -100vmax); }
+.pagina-zerotrenta .zt-scuro  { background: var(--zt-blu); box-shadow: 0 0 0 100vmax var(--zt-blu); color: var(--zt-chiaro-su-blu); }
+.pagina-zerotrenta .zt-chiaro { background: var(--zt-ambra-chiaro); box-shadow: 0 0 0 100vmax var(--zt-ambra-chiaro); }
+.pagina-zerotrenta .zt-ambra  { background: var(--zt-ambra); box-shadow: 0 0 0 100vmax var(--zt-ambra); color: var(--zt-blu); }
+
+/* titoli: Montserrat, a sinistra, senza il trattino acqua-verde del sito */
+.pagina-zerotrenta h1, .pagina-zerotrenta h2, .pagina-zerotrenta h3 { font-family: var(--etichetta); font-weight: 700; color: var(--zt-blu); line-height: 1.2; text-wrap: balance; letter-spacing: 0; }
+.pagina-zerotrenta .section[id] > h2 {
+  text-align: left; text-transform: none; letter-spacing: 0; margin: 0 0 36px;
+  font-weight: 700; font-size: clamp(1.7rem, 3vw, 2.25rem);
+}
+.pagina-zerotrenta .section[id] > h2::after { display: none; }
+.pagina-zerotrenta .zt-scuro h1, .pagina-zerotrenta .zt-scuro h2, .pagina-zerotrenta .zt-scuro h3 { color: #fff; }
+.pagina-zerotrenta p { margin: 0; }
+
+/* pulsanti: forma a pillola, Montserrat; ambra sempre con testo blu notte */
+.pagina-zerotrenta .zt-azioni .btn,
+.pagina-zerotrenta .zt-azioni-contatto .btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; box-sizing: border-box;
+  padding: 10px 28px; font-family: var(--etichetta); font-weight: 700; font-size: 1rem;
+}
+.pagina-zerotrenta .zt-azioni .btn.btn-wa { background: var(--zt-ambra); color: var(--zt-blu); border-color: var(--zt-ambra); }
+.pagina-zerotrenta .zt-azioni .btn.btn-wa:hover { background: #fff; border-color: #fff; color: var(--zt-blu); }
+.pagina-zerotrenta .zt-azioni .ico-wa { color: var(--zt-blu); }
+
+/* ===== 1. APERTURA: testo a sinistra, 0,30% grande a destra ===== */
+.pagina-zerotrenta .zt-apertura { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 72px; padding-bottom: 76px; }
+.pagina-zerotrenta .zt-apertura-testo { flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+.pagina-zerotrenta .zt-marchio { display: inline-flex; align-items: center; gap: 14px; }
+.pagina-zerotrenta .zt-marchio-quadrato {
+  display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 13px;
+  background: var(--zt-ambra); color: var(--zt-blu); font-family: var(--etichetta); font-weight: 700; font-size: 1rem; letter-spacing: -.02em;
+}
+.pagina-zerotrenta .zt-marchio-nome { font-family: var(--etichetta); font-weight: 700; font-size: 1.75rem; color: #fff; text-transform: lowercase; letter-spacing: -.01em; }
+.pagina-zerotrenta .zt-apertura h1 { margin: 0; font-size: clamp(2.1rem, 4.2vw, 3.25rem); line-height: 1.12; }
+.pagina-zerotrenta .zt-intro { font-size: 1.22rem; line-height: 1.55; max-width: 34em; color: var(--zt-chiaro-su-blu); }
+.pagina-zerotrenta .zt-firma { font-size: 1rem; color: var(--zt-chiaro-su-blu); }
+.pagina-zerotrenta .zt-cifra {
+  flex: 1 1 300px; min-width: 0; text-align: center; white-space: nowrap;
+  font-family: var(--etichetta); font-weight: 700; color: var(--zt-ambra);
+  font-size: clamp(5.25rem, 11.5vw, 9.25rem); line-height: 1; letter-spacing: -.04em;
+}
+
+/* ===== 2 e 5. TITOLO A SINISTRA, TESTO A DESTRA ===== */
+.pagina-zerotrenta .zt-due-colonne { display: flex; flex-wrap: wrap; gap: 24px 56px; }
+.pagina-zerotrenta .zt-due-colonne > h2 { flex: 1 1 320px; min-width: 0; margin: 0 !important; }
+.pagina-zerotrenta .zt-colonna { flex: 2 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.pagina-zerotrenta .zt-colonna > p { font-size: 1.22rem; line-height: 1.6; }
+
+/* ===== 3. COME FUNZIONA ===== */
+.pagina-zerotrenta .zt-passi { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 36px 28px; }
+.pagina-zerotrenta .zt-passi li { flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 10px; border-top: 3px solid var(--zt-ambra); padding-top: 18px; }
+.pagina-zerotrenta .zt-numero { font-family: var(--etichetta); font-weight: 700; font-size: 2.1rem; line-height: 1; color: var(--zt-ambra); }
+.pagina-zerotrenta .zt-passi h3 { margin: 0; font-size: 1.2rem; }
+.pagina-zerotrenta .zt-passi p { font-size: 1.06rem; line-height: 1.55; color: var(--zt-chiaro-su-blu); }
+
+/* ===== 4. COSA POSSIAMO FARE INSIEME ===== */
+.pagina-zerotrenta .zt-riquadri { display: flex; flex-wrap: wrap; gap: 24px; }
+.pagina-zerotrenta .zt-riquadro {
+  flex: 1 1 290px; min-width: 0; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px;
+  background: #fff; border: 2px solid var(--zt-ambra); border-radius: 18px; padding: 28px;
+}
+.pagina-zerotrenta .zt-riquadro h3 { margin: 0; font-size: 1.3rem; }
+.pagina-zerotrenta .zt-riquadro p { flex-grow: 1; font-size: 1.06rem; line-height: 1.55; }
+.pagina-zerotrenta .zt-link {
+  align-self: flex-start; padding: 10px 0; color: var(--zt-blu); font-weight: 700; font-size: 1.06rem;
+  text-decoration: underline; text-decoration-color: var(--zt-ambra); text-decoration-thickness: 3px; text-underline-offset: 5px;
+}
+.pagina-zerotrenta .zt-link:hover { color: var(--zt-blu); text-decoration-color: var(--zt-blu); }
+
+/* ===== 5. DOMANDE, sempre aperte ===== */
+.pagina-zerotrenta .zt-domande { gap: 24px; }
+.pagina-zerotrenta .zt-domanda { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #c9d3dd; padding-top: 20px; }
+.pagina-zerotrenta .zt-domanda h3 { margin: 0; font-size: 1.2rem; }
+.pagina-zerotrenta .zt-domanda p { font-size: 1.12rem; line-height: 1.6; }
+
+/* ===== 6. PARLIAMONE ===== */
+.pagina-zerotrenta .zt-ambra { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; padding-top: 60px; padding-bottom: 64px; }
+.pagina-zerotrenta .zt-ambra > h2 { margin: 0 !important; font-size: clamp(1.75rem, 3.4vw, 2.6rem) !important; }
+.pagina-zerotrenta .zt-invito { font-size: 1.22rem; line-height: 1.55; max-width: 36em; color: var(--zt-blu); }
+.pagina-zerotrenta .zt-azioni-contatto { display: flex; flex-wrap: wrap; gap: 14px; }
+.pagina-zerotrenta .zt-azioni-contatto .btn.btn-wa { background: var(--zt-blu); color: #fff; border-color: var(--zt-blu); }
+.pagina-zerotrenta .zt-azioni-contatto .btn.btn-wa .ico-wa { color: #fff; }
+.pagina-zerotrenta .zt-azioni-contatto .btn.btn-wa:hover { background: #0b4f86; border-color: #0b4f86; color: #fff; }
+.pagina-zerotrenta .zt-btn-mail { background: #fff; color: var(--zt-blu); border-color: #fff; }
+.pagina-zerotrenta .zt-btn-mail:hover { background: var(--zt-ambra-chiaro); border-color: var(--zt-ambra-chiaro); color: var(--zt-blu); }
+
+@media (max-width: 600px) {
+  .pagina-zerotrenta .section { padding: 56px 20px; }
+  .pagina-zerotrenta .zt-apertura { padding-top: 48px; gap: 28px; }
+}
