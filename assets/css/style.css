@@ -998,6 +998,13 @@ header nav a { font-family: var(--etichetta); font-weight: 500; text-transform: 
 .attestato-ico .ico { width: 32px; height: 32px; color: #fff; }
 .attestato-box p { margin: 0; font-size: 1.08rem; }
 .attestato-box strong { font-family: var(--etichetta); font-weight: 600; text-transform: uppercase; letter-spacing: .1em; font-size: 1rem; color: var(--blu); }
+/* Mindful Safety: logo AIESiL con link (obbligo dei soci) */
+.aiesil-box { display: flex; align-items: center; gap: 24px; max-width: 640px; margin: 20px auto 0; padding: 18px 28px; border-radius: var(--raggio); background: #fff; box-shadow: 0 14px 34px rgba(1,50,96,.1); text-align: left; }
+.aiesil-logo { flex: 0 0 auto; display: block; }
+.aiesil-logo img { display: block; width: 190px; height: auto; }
+.aiesil-box p { margin: 0; font-size: 1rem; }
+.aiesil-box p a { font-weight: 700; }
+@media (max-width: 600px) { .aiesil-box { flex-direction: column; text-align: center; padding: 20px 18px; gap: 14px; } }
 @media (max-width: 600px) { .attestato-box { flex-direction: column; text-align: center; padding: 22px 18px; } }
 /* Foto di apertura: fascia più bassa sugli schermi grandi, così nella prima schermata entra anche la frase di Silvia */
 @media (min-width: 900px) { .hero-foto { height: clamp(230px, 24vw, 330px); object-position: 50% 72%; } }
