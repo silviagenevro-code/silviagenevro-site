@@ -113,3 +113,12 @@
   .pagina-zerotrenta .section { padding: 56px 20px; }
   .pagina-zerotrenta .zt-apertura { padding-top: 48px; gap: 28px; }
 }
+
+/* ===== PIÈ DI PAGINA DI ZEROTRENTA ===== */
+.pagina-zerotrenta .zt-piede { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 36px 20px 40px; }
+.pagina-zerotrenta .zt-piede .zt-marchio { display: inline-flex; border-bottom: 0; text-decoration: none; margin-bottom: 6px; }
+.pagina-zerotrenta .zt-piede .zt-marchio-quadrato { width: 40px; height: 40px; border-radius: 10px; font-size: .8rem; }
+.pagina-zerotrenta .zt-piede .zt-marchio-nome { font-size: 1.35rem; }
+.pagina-zerotrenta .zt-piede .footer-link { margin-top: 0; }
+.pagina-zerotrenta .zt-piede a:hover { color: var(--zt-ambra); }
+.pagina-zerotrenta .zt-piede p { text-align: center; }
