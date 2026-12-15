@@ -1004,6 +1004,8 @@ header nav a { font-family: var(--etichetta); font-weight: 500; text-transform: 
 .aiesil-logo img { display: block; width: 190px; height: auto; }
 .aiesil-box p { margin: 0; font-size: 1rem; }
 .aiesil-box p a { font-weight: 700; }
+.aiesil-cert { max-width: 760px; margin-top: 32px; }
+#certificazioni .aiesil-logo img { width: 190px; max-width: 100%; height: auto; margin: 0; border-radius: 0; }
 @media (max-width: 600px) { .aiesil-box { flex-direction: column; text-align: center; padding: 20px 18px; gap: 14px; } }
 @media (max-width: 600px) { .attestato-box { flex-direction: column; text-align: center; padding: 22px 18px; } }
 /* Foto di apertura: fascia più bassa sugli schermi grandi, così nella prima schermata entra anche la frase di Silvia */
