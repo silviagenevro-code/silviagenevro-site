@@ -34,12 +34,14 @@
 </head>
 <body class="pagina-zerotrenta">
 
-{% include "header.html" %}
+<!-- BARRA IN ALTO: solo il marchio Zerotrenta, senza il menu del sito (Zerotrenta è un progetto a parte) -->
+<div class="zt-barra" role="banner">
+  <a class="zt-marchio" href="/zerotrenta/" aria-label="Zerotrenta"><span class="zt-marchio-quadrato" aria-hidden="true">0,30</span><span class="zt-marchio-nome">zerotrenta</span></a>
+</div>
 
 <!-- APERTURA -->
 <section class="section zt-apertura zt-scuro">
   <div class="zt-apertura-testo">
-    <p class="zt-marchio"><span class="zt-marchio-quadrato" aria-hidden="true">0,30</span><span class="zt-marchio-nome">Zerotrenta</span></p>
     <h1>Forma la tua impresa con i fondi che hai già versato</h1>
     <p class="zt-intro">Ti aiuto a capire se la formazione della tua azienda può essere finanziata, e a trasformarla in un percorso utile alle persone.</p>
     <div class="zt-azioni">
@@ -125,7 +127,6 @@
 
 {% include "footer.html" %}
 
-<script src="/assets/js/menu.js"></script>
 
 </body>
 </html>

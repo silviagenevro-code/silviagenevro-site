@@ -41,6 +41,12 @@
 .pagina-zerotrenta .zt-azioni .btn.btn-wa:hover { background: #fff; border-color: #fff; color: var(--zt-blu); }
 .pagina-zerotrenta .zt-azioni .ico-wa { color: var(--zt-blu); }
 
+/* ===== BARRA IN ALTO (al posto del menu del sito) ===== */
+.pagina-zerotrenta .zt-barra { background: var(--zt-blu); border-bottom: 1px solid rgba(255,255,255,.12); }
+.pagina-zerotrenta .zt-barra .zt-marchio { display: flex; width: fit-content; max-width: 1120px; margin: 0 auto; padding: 14px 24px; box-sizing: border-box; text-decoration: none; }
+.pagina-zerotrenta .zt-barra { display: flex; }
+.pagina-zerotrenta .zt-barra .zt-marchio { margin: 0 auto 0 max(0px, calc((100% - 1120px) / 2)); }
+
 /* ===== 1. APERTURA: testo a sinistra, 0,30% grande a destra ===== */
 .pagina-zerotrenta .zt-apertura { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; padding-top: 72px; padding-bottom: 76px; }
 .pagina-zerotrenta .zt-apertura-testo { flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
