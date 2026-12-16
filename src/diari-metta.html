@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diari della Gentilezza Amorevole: i booktrailer | Silvia Genevro Mindfulness</title>
+  <meta name="description" content="Guarda i booktrailer dei Diari della Gentilezza Amorevole di Silvia Genevro: due diari di pratica Metta, per adulti e per bambini, disponibili su Amazon.">
+  <meta property="og:title" content="Diari della Gentilezza Amorevole: i booktrailer | Silvia Genevro Mindfulness">
+  <meta property="og:description" content="Guarda i booktrailer dei Diari della Gentilezza Amorevole di Silvia Genevro: due diari di pratica Metta, per adulti e per bambini, disponibili su Amazon.">
+  <meta property="og:url" content="https://silviagenevro.it/diari-metta/">
+  <meta property="og:image" content="https://silviagenevro.it/assets/img/diari/diari-metta-anteprima.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/lato-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/montserrat-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/lora-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="canonical" href="https://silviagenevro.it/diari-metta/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://silviagenevro.it/"}, {"@type": "ListItem", "position": 2, "name": "Diari della Gentilezza Amorevole", "item": "https://silviagenevro.it/diari-metta/"}]}</script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  {% include "header.html" %}
+
+  <!-- APERTURA -->
+  <section class="section azienda-apertura meditazione-apertura">
+    <h1>Diari della Gentilezza Amorevole</h1>
+    <p class="azienda-sottotitolo meditazione-sottotitolo">Due diari di pratica Metta, uno grande e uno piccolo.<br>Guarda i booktrailer e scegli il tuo.</p>
+  </section>
+
+  <!-- I DUE BOOKTRAILER -->
+  <section class="section diari-trailer">
+    <article class="diario">
+      <h2>Edizione per adulti</h2>
+      <div class="diario-video">
+        <video controls playsinline preload="none" poster="/assets/img/diari/booktrailer-adulti.webp" width="720" height="1280" aria-label="Booktrailer del Diario della Gentilezza Amorevole, edizione per adulti">
+          <source src="/assets/media/diari/booktrailer-adulti.mp4" type="video/mp4">
+          Il tuo browser non supporta il video.
+        </video>
+      </div>
+      <p>Un posto dove fermarsi, scrivere, accorgersi di come cambia il cuore pagina dopo pagina.</p>
+      <a class="btn primary" href="https://www.amazon.it/dp/B0HSHTRL9V" target="_blank" rel="noopener">Acquista su Amazon</a>
+    </article>
+
+    <article class="diario">
+      <h2>Edizione per bambini</h2>
+      <div class="diario-video">
+        <video controls playsinline preload="none" poster="/assets/img/diari/booktrailer-bambini.webp" width="720" height="1280" aria-label="Booktrailer del Diario della Gentilezza Amorevole, edizione per bambini">
+          <source src="/assets/media/diari/booktrailer-bambini.mp4" type="video/mp4">
+          Il tuo browser non supporta il video.
+        </video>
+      </div>
+      <p>Per i bambini dai 6 anni in su: un diario da vivere, con disegni da colorare, esercizi e pagine da scrivere.</p>
+      <a class="btn primary" href="https://www.amazon.it/dp/B0HTP7TW4L" target="_blank" rel="noopener">Acquista su Amazon</a>
+    </article>
+  </section>
+
+  <!-- PER SAPERNE DI PIÙ -->
+  <section id="continua" class="section tinta">
+    <h2>Per saperne di più</h2>
+    <div class="approfondimenti">
+      <a class="approfondimento" href="/blog/amore-si-allena-metta/">
+        <img src="/assets/img/blog/amore-si-allena.webp" width="1600" height="901" alt="" loading="lazy">
+        <span class="approfondimento-testo">
+          <strong>L'amore si allena</strong>
+          <span>Che cos'è la metta e come usare i due diari, anche insieme in famiglia.</span>
+        </span>
+      </a>
+      <a class="approfondimento" href="/meditazione/">
+        <img src="/assets/img/meditazione-copertina.webp" width="1400" height="794" alt="" loading="lazy">
+        <span class="approfondimento-testo">
+          <strong>Meditazione guidata</strong>
+          <span>Qualche minuto di presenza e ascolto, in omaggio.</span>
+        </span>
+      </a>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="newsletter" class="section">
+    {% include "newsletter.html" %}
+  </section>
+
+<script>
+  // quando parte un trailer, l'altro si ferma
+  (function () {
+    var vv = document.querySelectorAll(".diario-video video");
+    vv.forEach(function (v) {
+      v.addEventListener("play", function () { vv.forEach(function (a) { if (a !== v) a.pause(); }); });
+    });
+  })();
+</script>
+<script src="/assets/js/menu.js"></script>
+{% include "footer.html" %}
